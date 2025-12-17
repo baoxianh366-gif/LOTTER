@@ -1,0 +1,5 @@
+{
+  "name": "星云抽奖系统",
+  "description": "一个视觉震撼的赛博朋克风格年会抽奖系统。支持自动生成虚拟名单、Excel导入、奖品配置以及‘内定’功能。",
+  "requestFramePermissions": []
+}
